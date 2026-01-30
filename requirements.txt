@@ -1,0 +1,21 @@
+# 音频切割 - 依赖配置
+# 使用清华镜像源加速安装: pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# GUI框架
+PyQt5>=5.15.0
+
+# 人声分离模型
+demucs>=4.0.0
+
+# 深度学习框架
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# 音频处理
+librosa>=0.10.0
+soundfile>=0.12.0
+scipy>=1.11.0
+numpy>=1.24.0
+
+# 工具库
+colorlog>=6.7.0
